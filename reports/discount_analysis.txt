@@ -1,0 +1,164 @@
+E-COMMERCE PROFITABILITY ANALYSIS
+DISCOUNT ANALYSIS - SQL FINDINGS
+
+Project Objective:
+To understand how discounts are associated with sales,
+profitability, profit margins, and loss-making records.
+
+Tools Used:
+MySQL Workbench
+
+Dataset:
+Orders and Product tables
+
+1. DISCOUNT VS NO-DISCOUNT PERFORMANCE
+
+
+No Discount:
+- Profit margin: 52%
+- Average profit per record: 273
+
+Discount Given:
+- Profit margin: 41%
+- Average profit per record: 198
+
+Key Findings:
+- Discounts improve the total sales and total profit not pprofit margin
+- Records without discounts have a higher profit margin.
+- The margin difference is 11 percentage points.
+- Average profit per record is approximately 27.5% lower
+  for discounted records.
+
+Business Interpretation:
+Discounted records show lower profitability compared
+with records without discounts.
+
+2. DISCOUNT RANGE ANALYSIS
+
+Discount Range | Sales  | Profit | Profit Margin
+------------------------------------------------------------
+0%             | 6.08M  | 3.20M  | 52.61%
+1-10%          | 13.05M | 6.50M  | 49.80%
+10-20%         | 13.33M | 5.91M  | 44.32%
+20-30%         | 5.57M  | 2.10M  | 37.61%
+Above 30%      | 5.75M  | 1.15M  | 20.00%
+
+Key Findings:
+- Profit margin decreases as discount ranges increase.
+- The 1-10% discount range generates the highest total profit.
+- Discounts above 30% have the lowest profit margin.
+
+Business Interpretation:
+Higher discount ranges are associated with lower profit
+margins. Moderate discounts appear more profitable than
+heavy discounting in this dataset.
+
+3. PRODUCT-LEVEL DISCOUNT ANALYSIS
+
+Analysis Criteria:
+- Average discount greater than 15%.
+- Profit margin below 20%.
+
+Finding:
+- Smart Watch was identified as a product meeting both
+  conditions.
+
+Business Interpretation:
+Smart Watch requires further investigation because it
+combines relatively high average discounts with low
+profitability.
+
+4. SMART WATCH LOSS ANALYSIS
+
+Findings:
+- 29 loss-making Smart Watch records were identified.
+- All 29 records had discounts above 35%.
+
+Business Interpretation:
+High discount levels are present in these loss-making
+Smart Watch records. This product may require closer
+monitoring of discount strategies and profitability.
+
+5. OVERALL LOSS ANALYSIS
+
+Findings:
+- Total loss-making records: 1,200
+- Total loss: 120,000
+- Average discount on loss-making records: 50%
+- All identified loss-making records had discounts
+  above 30%.
+
+Business Interpretation:
+Loss-making records are concentrated in the higher
+discount ranges. High-discount transactions should be
+monitored carefully.
+
+6. DATA QUALITY VALIDATION
+
+Columns Checked:
+- net_sales
+- profit
+- discount_percentage
+
+Findings:
+- Total records checked: 90,401
+- Missing net_sales values: 0
+- Missing profit values: 0
+- Missing discount_percentage values: 0
+
+Conclusion:
+No missing values were identified in the three key
+financial columns used for discount analysis.
+
+7. OVERALL BUSINESS INSIGHTS
+
+
+  1. Non-discounted records have higher profit margins
+   than discounted records.
+
+  2. Profit margins decline across increasing discount
+   ranges.
+
+  3. The 1-10% discount range generates the highest
+   total profit.
+
+  4. Discounts above 30% are associated with significantly
+   lower profit margins.
+
+  5. Smart Watch is a product requiring further
+   profitability investigation.
+
+  6. All identified loss-making records fall within
+   discount levels above 30%.
+
+
+8. FURTHER ANALYSIS PLANNED
+
+The following questions will be investigated using
+Python (Pandas):
+
+1. Are higher-priced products receiving higher discounts?
+2. Is product rating associated with discount levels?
+3. Which product categories receive the highest discounts?
+4. Which products generate the highest losses?
+5. How do discount levels relate to sales and profitability?
+
+Planned Visualizations:
+- Discount distribution
+- Discount vs profit margin
+- Discount vs product price
+- Discount vs product rating
+- Category-wise discount comparison
+- Product-level profitability
+
+
+------------------------------------------------------------
+IMPORTANT ANALYTICAL NOTE
+------------------------------------------------------------
+
+These findings describe observed relationships in the
+dataset. They do not establish that discounts alone
+cause lower profits or losses.
+
+Further analysis is required to understand the factors
+influencing discount decisions and profitability.
