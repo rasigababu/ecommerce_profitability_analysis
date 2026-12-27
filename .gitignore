@@ -1,0 +1,29 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE files
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Raw datasets - do not upload dataset files
+data/*.csv
+data/*.xlsx
+data/*.xls
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
